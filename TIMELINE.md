@@ -2,6 +2,10 @@
 
 Every milestone of the RF 315MHz remote, newest first.
 
+## 2026-12-09 — Final build and demo ✅
+- Modules mounted on 3D-printed plates: **SEND** (Uno, button, FS1000A) and **RX** (XY-MK-5V, blue LED), with antennas on both.
+- Demo video: every press toggles the LED, and the Serial Monitor logs each `PRESS` with its transitions and % HIGH. Media: [`docs/media/`](docs/media/)
+
 ## 2026-12-09 — Project published
 - Repository opened as a public portfolio of the build (all rights reserved).
 

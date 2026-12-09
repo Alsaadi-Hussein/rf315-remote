@@ -15,6 +15,16 @@
 | 🔇 **Idle** | Receiver quiet at idle: 0–3 transitions per 50 ms (measured) |
 | 🔧 **Role** | Design, wiring, firmware and debugging — **Hussein Alsaadi** |
 
+![The finished build: transmitter plate (SEND) and receiver plate (RX)](docs/media/build-front.jpg)
+
+---
+
+## العرض · Demo
+
+<img src="docs/media/demo.gif" width="320" alt="Each press toggles the blue LED on the RX plate">
+
+Each press of the red button toggles the blue LED on the receiver plate. Full video with the Serial Monitor output: [`docs/media/demo.mp4`](docs/media/demo.mp4)
+
 ---
 
 ## كيف يشتغل · How it works
@@ -62,8 +72,13 @@ flowchart TD
 | Push button + 10 kΩ | Button 5V → DATA, resistor DATA → GND |
 | LED + 220 Ω | Sinking: 5V → 220 Ω → LED → D8 (LOW = on) |
 | Antennas | On ANT of both modules |
+| 3D-printed plates | **SEND** plate (Uno, button, FS1000A) and **RX** plate (XY-MK-5V, LED) |
 
 Full wiring: [`docs/wiring.md`](docs/wiring.md)
+
+| | |
+|---|---|
+| ![Side view](docs/media/build-side.jpg) | ![SEND and RX plates](docs/media/build-plates.jpg) |
 
 ---
 
@@ -76,6 +91,7 @@ The build log lives in [`TIMELINE.md`](TIMELINE.md).
 | 2026-12-06 | Parts, first wiring, first firmware (transition counting) |
 | 2026-12-06 | Serial logs reveal burst-only behaviour → toggle firmware |
 | 2026-12-08 | Final wiring on shared 5V/GND, sinking LED, threshold tuning ✅ |
+| 2026-12-09 | Mounted on 3D-printed SEND / RX plates, demo video ✅ |
 | next | Range test, addressed packets (RadioHead RH_ASK or HT12E/HT12D) |
 
 ---
@@ -88,6 +104,7 @@ The build log lives in [`TIMELINE.md`](TIMELINE.md).
 ├── tools/
 │   └── rf315_diag/       # prints transitions and % HIGH per 20 ms window
 ├── docs/
+│   ├── media/            # photos, demo video and GIF
 │   ├── wiring.md
 │   └── debugging.md      # what went wrong and how it was found
 └── TIMELINE.md
