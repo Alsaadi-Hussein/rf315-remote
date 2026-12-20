@@ -112,8 +112,8 @@ The build log lives in [`TIMELINE.md`](TIMELINE.md).
 
 ---
 
-## الحقوق · Rights
-
-© 2026 Hussein Alsaadi. **All rights reserved.** This repository is published to showcase the work. It is **not** open source: no permission is granted to copy, modify, redistribute or use it commercially. See [LICENSE](LICENSE).
-
 Contact: [GitHub @Alsaadi-Hussein](https://github.com/Alsaadi-Hussein)
+
+## License
+
+Released under the [MIT License](LICENSE). © 2026 Hussein Al-Saadi.
